@@ -1,0 +1,7 @@
+{
+  "name": "Scorpio",
+  "description": "A local, browser-based voice assistant named Scorpio. Features real-time voice interaction, time telling, and website automation using Web Speech API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
